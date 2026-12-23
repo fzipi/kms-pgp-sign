@@ -1,0 +1,3 @@
+/kms-pgp-sign
+*.asc
+!testdata/*.asc
